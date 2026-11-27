@@ -101,10 +101,9 @@ This project uses **Pipenv** for dependency management.
    Create a `.env` file in the root directory and add your API keys:
    ```env
    GROQ_API_KEY="your_groq_api_key"
-   OPENAI_API_KEY="your_openai_api_key"
+   HF_TOKEN="your_hf_token"
    TAVILY_API_KEY="your_tavily_api_key"
-   HUGGINGFACEHUB_API_TOKEN="your_hf_token"
-   POSTGRES_URI="postgresql://user:password@localhost:5432/dbname"
+   DATABASE_URL="postgresql://user:password@localhost:5432/dbname"
    ```
 
 5. **Run an example:**
