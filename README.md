@@ -98,10 +98,16 @@ This project uses **Pipenv** for dependency management.
    ```
 
 4. **Configure environment variables:**
-   Create a `.env` file in the root directory and add your API keys:
+   Create a `.env` file in the root directory (or copy `.env.example`) and add your credentials:
+
+   * **`GROQ_API_KEY`**: Get your API key from [Groq Console](https://console.groq.com/keys)
+   * **`HF_TOKEN`**: Generate an access token at [Hugging Face Settings](https://huggingface.co/settings/tokens)
+   * **`TAVILY_API_KEY`**: Get your search API key from [Tavily](https://app.tavily.com/)
+   * **`DATABASE_URL`**: Connection string for your local or hosted [PostgreSQL](https://www.postgresql.org/) database
+
    ```env
    GROQ_API_KEY="your_groq_api_key"
-   HF_TOKEN="your_hf_token"
+   HF_TOKEN="your_huggingface_token"
    TAVILY_API_KEY="your_tavily_api_key"
    DATABASE_URL="postgresql://user:password@localhost:5432/dbname"
    ```
