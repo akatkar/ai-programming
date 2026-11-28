@@ -50,7 +50,7 @@ class Agent:
 
 
 def main():
-    db_url = os.environ('DATABASE_URL')
+    db_url = os.environ['DATABASE_URL']
 
     with PostgresSaver.from_conn_string(db_url) as checkpointer:
         checkpointer.setup()
