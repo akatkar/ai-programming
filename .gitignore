@@ -1,4 +1,5 @@
 .env
-/chroma/
-/.vscode/
-/__pycache__/
+chroma/
+.vscode/
+__pycache__/
+*.py[cod]
